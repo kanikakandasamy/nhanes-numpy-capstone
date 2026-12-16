@@ -22,6 +22,16 @@ A comprehensive exploratory data analysis (EDA) and statistical visualization re
 
 ---
 
+## Key Verified Findings
+
+* **Cohort Sizes:** `4,081` adult males and `4,221` adult females (`0` missing values).
+* **Weight Distributions:** Both cohorts are right-skewed (`1.033` female skewness vs. `0.984` male skewness), with males averaging `88.36 kg` (median `85.00 kg`) and females averaging `77.40 kg` (median `73.60 kg`).
+* **Female BMI:** Mean `30.10 kg/m^2` (median `28.89 kg/m^2`, SD `7.76`), with `44.2%` in the obese range, `27.9%` overweight, `25.9%` normal weight, and `2.0%` underweight.
+* **Correlations (Female):** Weight, hip circumference, waist circumference, and BMI correlate strongly ($r = 0.8974\text{–}0.9466$), whereas standing height correlates weakly with BMI ($r = 0.0331$).
+* **Waist Ratios:** WHtR medians overlap closely across sexes (`0.6097` female vs. `0.5819` male), whereas WHR clearly separates them (`0.9029` female vs. `0.9767` male).
+
+---
+
 ## Dataset Schema
 
 Excerpts sourced from [`gagolews/teaching-data`](https://github.com/gagolews/teaching-data/tree/master/marek) (`nhanes_adult_male_bmx_2020.csv` & `nhanes_adult_female_bmx_2020.csv`):
